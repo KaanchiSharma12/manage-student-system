@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <div id="header"></div>
+
+
+    <!-- Dashboard -->
+    <div class="max-w-5xl mx-auto mt-10">
+
+        <h1 class="text-4xl font-bold">
+            Dashboard
+        </h1>
+
+        <p class="text-gray-500 mt-2">
+            Welcome back, Admin!
+        </p>
+
+
+        <!-- Cards -->
+        <div class="flex gap-8 mt-10">
+
+            <!-- Student Card -->
+            <div class="bg-white shadow p-8 rounded-xl w-[420px]">
+
+                <h2 class="text-gray-600 text-lg font-semibold">
+                    Total Students
+                </h2>
+
+                <h1 id="studentCount" class="text-5xl mt-5 text-black-500 font-bold">
+                    120
+                </h1>
+
+                <p class="text-blue-600 mt-4 font-semibold">
+                    View all students
+                </p>
+
+            </div>
+
+
+            <!-- Course Card -->
+            <div class="bg-white shadow p-8 rounded-xl w-[420px]">
+
+                <h2 class="text-gray-600 text-lg font-semibold ">
+                    Total Courses
+                </h2>
+
+                <h1 id="courseCount" class="text-5xl mt-5 text-black-600 font-bold">
+                    8
+                </h1>
+
+                <p class="text-blue-600 mt-4 font-semibold">
+                    View all courses
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
