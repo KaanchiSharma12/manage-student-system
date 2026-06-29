@@ -1,97 +1,66 @@
 <!DOCTYPE html>
 <html>
-
 <head>
-
     <title>Add Course</title>
-
     <script src="https://cdn.tailwindcss.com"></script>
-
 </head>
 
 <body class="bg-gray-100">
 
-    <!-- Navbar -->
-    <div id="header"></div>
+<div id="header"></div>
 
+<div class="w-[95%] md:w-[80%] mx-auto bg-white mt-10 p-5 md:p-8 rounded shadow">
 
-    <div class="w-[80%] mx-auto bg-white mt-10 p-8 rounded shadow">
+    <h1 class="text-2xl md:text-3xl font-bold">Add New Course</h1>
+    <p class="text-gray-500 mb-8">Fill details below</p>
 
-        <h1 class="text-3xl font-bold">
-            Add New Course
-        </h1>
+    <!-- GRID RESPONSIVE -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
 
-        <p class="text-gray-500 mb-8">
-            Fill details below
-        </p>
-
-
-        <div class="grid grid-cols-2 gap-8">
-
-            <div>
-
-                <label class="font-semibold">
-                    Course Code
-                </label>
-
-                <input id="courseCode" type="text" class="border w-full p-2 mt-2" placeholder="Enter course code">
-
-            </div>
-
-
-            <div>
-
-                <label class="font-semibold">
-                    Course Name
-                </label>
-
-                <input id="courseName" type="text" class="border w-full p-2 mt-2" placeholder="Enter course name">
-
-            </div>
-
+        <div>
+            <label class="font-semibold">Course Code</label>
+            <input id="courseCode" type="text"
+                class="border w-full p-2 mt-2 rounded"
+                placeholder="Enter course code">
         </div>
 
-
-        <div class="mt-6">
-
-            <label class="font-semibold">
-                Duration
-            </label>
-
-            <input id="duration" type="text" class="border w-full p-2 mt-2" placeholder="Eg. 3 years">
-
-        </div>
-
-
-        <div class="mt-6">
-
-            <label class="font-semibold">
-                Description
-            </label>
-
-            <textarea id="description" class="border w-full p-2 mt-2" rows="4"></textarea>
-
-        </div>
-
-
-        <div class="flex justify-end gap-4 mt-8">
-
-            <button type="reset" class="border px-5 py-2">
-                Reset
-            </button>
-
-            <button onclick="saveCourse()" class="bg-blue-600 text-white px-5 py-2 rounded">
-
-                Save Course
-
-            </button>
-
+        <div>
+            <label class="font-semibold">Course Name</label>
+            <input id="courseName" type="text"
+                class="border w-full p-2 mt-2 rounded"
+                placeholder="Enter course name">
         </div>
 
     </div>
 
-    <script src="script.js"></script>
+    <div class="mt-6">
+        <label class="font-semibold">Duration</label>
+        <input id="duration" type="text"
+            class="border w-full p-2 mt-2 rounded"
+            placeholder="Eg. 3 years">
+    </div>
+
+    <div class="mt-6">
+        <label class="font-semibold">Description</label>
+        <textarea id="description"
+            class="border w-full p-2 mt-2 rounded"
+            rows="4"></textarea>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-end gap-4 mt-8">
+        <button type="reset" class="border px-5 py-2 rounded">
+            Reset
+        </button>
+
+        <button onclick="saveCourse()"
+            class="bg-blue-600 text-white px-5 py-2 rounded">
+            Save Course
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
-
 </html>
